@@ -30,9 +30,6 @@
             android:name=".HomeActivity"
             android:exported="false" />
         <activity
-            android:name=".MainActivity"
-            android:exported="false" />
-        <activity
             android:name=".AccountManagementActivity"
             android:exported="false" />
         <activity
@@ -43,6 +40,15 @@
             android:exported="false" />
         <activity
             android:name=".ChangePasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ContractManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CreateContractActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ContractDetailActivity"
             android:exported="false" />
     </application>
 

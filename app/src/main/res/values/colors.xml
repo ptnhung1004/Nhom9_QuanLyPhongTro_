@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="orange_primary">#F58220</color>
+    <color name="orange_light">#FFB74D</color>
+    <color name="orange_button">#FC8113</color>
+    <color name="link_color">#FF4B5C</color>
+    <color name="input_bg">#F5F5F5</color>
+    <color name="gray_text">#757575</color>
+    <color name="light_orange_border">#FFE0B2</color>
+    <color name="blue_button">#007AFF</color>
+    <color name="green_status">#E8F5E9</color>
+    <color name="green_text">#2E7D32</color>
+    <color name="red_icon">#F44336</color>
+    <color name="card_bg_chutro">#FFF3E0</color>
+</resources>

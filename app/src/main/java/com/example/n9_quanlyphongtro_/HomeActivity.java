@@ -34,5 +34,14 @@ public class HomeActivity extends AppCompatActivity {
                 startActivity(intent);
             }
         });
+
+        MaterialCardView btnContractManagement = findViewById(R.id.btnContractManagement);
+        btnContractManagement.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(HomeActivity.this, ContractManagementActivity.class);
+                startActivity(intent);
+            }
+        });
     }
 }

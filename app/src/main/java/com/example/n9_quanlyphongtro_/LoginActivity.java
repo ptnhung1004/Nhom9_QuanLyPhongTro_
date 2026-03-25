@@ -8,6 +8,7 @@ import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.ImageView;
+import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
 
 public class LoginActivity extends AppCompatActivity {
@@ -15,6 +16,7 @@ public class LoginActivity extends AppCompatActivity {
     private EditText edtPassword;
     private ImageView imgShowPassword;
     private Button btnLogin;
+    private TextView tvForgotPassword;
     private boolean isPasswordVisible = false;
 
     @Override
@@ -25,6 +27,7 @@ public class LoginActivity extends AppCompatActivity {
         edtPassword = findViewById(R.id.edtPassword);
         imgShowPassword = findViewById(R.id.imgShowPassword);
         btnLogin = findViewById(R.id.btnLogin);
+        tvForgotPassword = findViewById(R.id.tvForgotPassword);
 
         imgShowPassword.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -40,6 +43,15 @@ public class LoginActivity extends AppCompatActivity {
                 Intent intent = new Intent(LoginActivity.this, HomeActivity.class);
                 startActivity(intent);
                 finish(); // Đóng LoginActivity để không quay lại được bằng nút Back
+            }
+        });
+
+        tvForgotPassword.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                // Chuyển sang màn hình xác thực OTP
+                Intent intent = new Intent(LoginActivity.this, OtpVerificationActivity.class);
+                startActivity(intent);
             }
         });
     }

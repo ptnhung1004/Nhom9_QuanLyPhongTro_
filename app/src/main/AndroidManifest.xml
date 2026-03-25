@@ -30,9 +30,6 @@
             android:name=".HomeActivity"
             android:exported="false" />
         <activity
-            android:name=".MainActivity"
-            android:exported="false" />
-        <activity
             android:name=".AccountManagementActivity"
             android:exported="false" />
         <activity
@@ -43,6 +40,12 @@
             android:exported="false" />
         <activity
             android:name=".ChangePasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".hoadon.MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".hoadon.CreateInvoiceActivity"
             android:exported="false" />
     </application>
 

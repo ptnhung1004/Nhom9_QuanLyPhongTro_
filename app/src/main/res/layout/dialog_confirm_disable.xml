@@ -3,6 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="300dp"
     android:layout_height="wrap_content"
+    android:layout_gravity="center"
     app:cardCornerRadius="24dp"
     app:cardElevation="8dp">
 
@@ -19,10 +20,11 @@
             android:padding="24dp">
 
             <TextView
+                android:id="@+id/tvDialogTitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:gravity="center"
-                android:text="Xác nhận vô hiệu\nhóa tài khoản ?"
+                android:text="Vô hiệu hoá tài khoản?"
                 android:textColor="@color/white"
                 android:textSize="18sp"
                 android:textStyle="bold" />

@@ -56,6 +56,15 @@
         <activity
             android:name=".ContractDetailActivity"
             android:exported="false" />
+        <activity
+            android:name=".RoomManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddRoomActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditRoomActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

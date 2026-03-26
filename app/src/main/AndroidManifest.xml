@@ -46,6 +46,8 @@
             android:exported="false" />
         <activity
             android:name=".hoadon.CreateInvoiceActivity"
+            android:exported="false" />
+        <activity
             android:name=".ContractManagementActivity"
             android:exported="false" />
         <activity

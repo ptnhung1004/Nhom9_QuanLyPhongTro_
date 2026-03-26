@@ -37,13 +37,18 @@ public class HomeActivity extends AppCompatActivity {
             }
         });
 
-        // 3. MỚI THÊM: Nút Quản lý hóa đơn
+        // 3. Nút Quản lý hóa đơn
         MaterialCardView btnQuanLyHoaDon = findViewById(R.id.btnQuanLyHoaDon);
         btnQuanLyHoaDon.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 // Gọi sang MainActivity nằm trong thư mục hoadon
                 Intent intent = new Intent(HomeActivity.this, com.example.n9_quanlyphongtro_.hoadon.MainActivity.class);
+                startActivity(intent);
+            }
+        });
+
+        // 4. Nút Quản lý hợp đồng
         MaterialCardView btnContractManagement = findViewById(R.id.btnContractManagement);
         btnContractManagement.setOnClickListener(new View.OnClickListener() {
             @Override

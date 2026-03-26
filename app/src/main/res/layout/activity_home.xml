@@ -52,6 +52,7 @@
             android:columnCount="2"
             android:padding="12dp">
 
+            <!-- 1. Quản lý phòng -->
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/btnQuanLyPhong"
                 android:layout_width="0dp"
@@ -92,8 +93,8 @@
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
+            <!-- 2. Quản lý hợp đồng -->
             <com.google.android.material.card.MaterialCardView
-                android:id="@+id/btnQuanLyHopDong"
                 android:id="@+id/btnContractManagement"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
@@ -133,6 +134,7 @@
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
+            <!-- 3. Quản lý hóa đơn -->
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/btnQuanLyHoaDon"
                 android:layout_width="0dp"
@@ -173,6 +175,7 @@
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
+            <!-- 4. Quản lý chi phí -->
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/btnQuanLyChiPhi"
                 android:layout_width="0dp"
@@ -213,8 +216,9 @@
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
+            <!-- 5. Báo cáo thống kê -->
             <com.google.android.material.card.MaterialCardView
-                android:id="@+id/btnBaoCaoThongKe"
+                android:id="@+id/btnThongKe"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_columnWeight="1"
@@ -253,6 +257,7 @@
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
+            <!-- 6. Quản lý tài khoản -->
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/btnAccountManagement"
                 android:layout_width="0dp"

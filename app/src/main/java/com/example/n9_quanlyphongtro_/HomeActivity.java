@@ -77,5 +77,15 @@ public class HomeActivity extends AppCompatActivity {
                 startActivity(intent);
             }
         });
+
+        // 6. Nút Báo cáo thống kê
+        MaterialCardView btnThongKe = findViewById(R.id.btnThongKe);
+        btnThongKe.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(HomeActivity.this, ReportManagementActivity.class);
+                startActivity(intent);
+            }
+        });
     }
 }

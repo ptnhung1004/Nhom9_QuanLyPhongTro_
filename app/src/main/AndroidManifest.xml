@@ -74,6 +74,9 @@
         <activity
             android:name=".UpdateExpenseActivity"
             android:exported="false" />
+        <activity
+            android:name=".ReportManagementActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

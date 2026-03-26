@@ -65,6 +65,15 @@
         <activity
             android:name=".EditRoomActivity"
             android:exported="false" />
+        <activity
+            android:name=".ExpenseManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddExpenseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UpdateExpenseActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

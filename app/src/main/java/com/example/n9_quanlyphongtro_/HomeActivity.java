@@ -67,5 +67,15 @@ public class HomeActivity extends AppCompatActivity {
                 startActivity(intent);
             }
         });
+
+        // 5. Nút Quản lý chi phí
+        MaterialCardView btnQuanLyChiPhi = findViewById(R.id.btnQuanLyChiPhi);
+        btnQuanLyChiPhi.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(HomeActivity.this, ExpenseManagementActivity.class);
+                startActivity(intent);
+            }
+        });
     }
 }

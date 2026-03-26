@@ -42,6 +42,10 @@
             android:name=".ChangePasswordActivity"
             android:exported="false" />
         <activity
+            android:name=".hoadon.MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".hoadon.CreateInvoiceActivity"
             android:name=".ContractManagementActivity"
             android:exported="false" />
         <activity

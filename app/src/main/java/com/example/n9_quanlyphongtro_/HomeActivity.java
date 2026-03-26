@@ -14,6 +14,7 @@ public class HomeActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_home);
 
+        // 1. Nút Đăng xuất
         ImageView btnLogout = findViewById(R.id.btnLogout);
         btnLogout.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -26,6 +27,7 @@ public class HomeActivity extends AppCompatActivity {
             }
         });
 
+        // 2. Nút Quản lý tài khoản
         MaterialCardView btnAccountManagement = findViewById(R.id.btnAccountManagement);
         btnAccountManagement.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -35,6 +37,13 @@ public class HomeActivity extends AppCompatActivity {
             }
         });
 
+        // 3. MỚI THÊM: Nút Quản lý hóa đơn
+        MaterialCardView btnQuanLyHoaDon = findViewById(R.id.btnQuanLyHoaDon);
+        btnQuanLyHoaDon.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                // Gọi sang MainActivity nằm trong thư mục hoadon
+                Intent intent = new Intent(HomeActivity.this, com.example.n9_quanlyphongtro_.hoadon.MainActivity.class);
         MaterialCardView btnContractManagement = findViewById(R.id.btnContractManagement);
         btnContractManagement.setOnClickListener(new View.OnClickListener() {
             @Override

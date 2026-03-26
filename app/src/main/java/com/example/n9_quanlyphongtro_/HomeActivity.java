@@ -44,6 +44,11 @@ public class HomeActivity extends AppCompatActivity {
             public void onClick(View v) {
                 // Gọi sang MainActivity nằm trong thư mục hoadon
                 Intent intent = new Intent(HomeActivity.this, com.example.n9_quanlyphongtro_.hoadon.MainActivity.class);
+        MaterialCardView btnContractManagement = findViewById(R.id.btnContractManagement);
+        btnContractManagement.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(HomeActivity.this, ContractManagementActivity.class);
                 startActivity(intent);
             }
         });

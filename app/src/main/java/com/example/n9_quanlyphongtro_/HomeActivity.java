@@ -14,6 +14,16 @@ public class HomeActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_home);
 
+        // Nút Quản lý phòng
+        MaterialCardView btnQuanLyPhong = findViewById(R.id.btnQuanLyPhong);
+        btnQuanLyPhong.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(HomeActivity.this, RoomManagementActivity.class);
+                startActivity(intent);
+            }
+        });
+
         // 1. Nút Đăng xuất
         ImageView btnLogout = findViewById(R.id.btnLogout);
         btnLogout.setOnClickListener(new View.OnClickListener() {
